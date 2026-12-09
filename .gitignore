@@ -11,3 +11,6 @@ __pycache__/
 *.mov
 *.wav
 .cache/
+
+# skilly
+!/skilly/
